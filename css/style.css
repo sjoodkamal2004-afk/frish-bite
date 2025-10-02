@@ -1,0 +1,326 @@
+/*Global*/
+body {
+	font-family:'Readex Pro', sans-serif;
+	margin:0;
+	height:10000px;
+}
+a{text-decoration:none;}
+
+/**GLOBAL classes**/
+.container{width:80%;margin:auto;}
+
+.d-flex{display:flex;}
+
+.justify-content{justify-content:space-between}
+
+.align-item{align-items:center;}
+
+.reset-ul{padding:0 ;margin:0 ;list-style:none}
+
+.btn-link {
+	background-color: #FFCB45;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #1D1D1D;
+	display:flex;
+	align-items:center;
+	display:inline-flex;
+	}
+.btn-link svg {margin-right:5px;}	
+
+.text-center {text-align:center;}
+	
+/** Start Header**/
+
+.header{
+	position:fixed;
+	width:100%;
+	background:#FFF9EA;
+	z-index:2;
+}
+
+.header-menu li a {
+	color:#1D1D1DB2;
+	margin:0 15px;
+	position:relative;
+	display:block;
+}
+
+.header-menu li a:hover,
+.header-menu li a.active{color:#000;}
+
+.header-menu li a:after{
+	content:'';
+	bottom:-60px;
+	transition:all .5s ease;
+}
+	
+.header-menu li a:hover:after,
+.header-menu li a.active:after{
+	height:4px;
+	background:#FFCB45;
+	display:block;
+	border-radius:4px;
+	position:absolute;
+	bottom:-6px;
+	width:100%;
+}
+
+.header-btns > div {margin-left:15px;}
+
+.header-btns .cart{position:relative;}
+
+.header-btns .cart span {
+	width:15px;
+	height:15px;
+	display:block;
+	background-color:#FFCB45;
+	border-radius:50%;
+	font-size:12px;
+	position:absolute; 
+	top:-8px;
+	right:-8px;
+	line-height:15px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+/** End Header**/
+
+/** Srart Hero **/
+.hero {
+	background-image:url(../img/shapes.png);
+	background-repeat:no-repeat;
+	background-size:cover;
+	padding-top:100px;
+}
+
+.hero h2{
+	font-size:30px;
+}
+
+.hero span{
+	color:#FFCB45;
+}
+/** End Hero **/
+
+/** Srart How it works **/
+
+.section-heading{margin-top:100px;}
+
+.section-heading span {
+	color:#FFCB45;
+	display:block;
+}
+
+.section-heading p {
+	color:#1D1D1DB2;
+	max-width:60%;
+	margin: auto;
+}
+
+.featurs{
+	margin-top:50px;
+}
+
+/** End How it works **/
+
+/** Start Our menu **/
+.menus{
+	justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.menus .menu {
+	box-shadow:0 0 8px #00000024;
+	border-radius:10px;
+	background:#F1F1F1;
+	overflow:hidden;
+	width:23%;
+}
+
+.menus .menu img {
+	background-color:#F1F1F1;
+}
+
+.menus .menu .content h3{margin:10px 0;margin-top:0}
+
+.menus .menu .content {
+	background: white;
+    position: relative;
+    z-index: 1;
+    border-radius: 70px 70px 0 0;
+	padding:15px;
+	
+}
+
+.wishlist.added svg path{fill: #FFCB45;}
+.more-menu{
+	margin-top:50px;
+}
+	
+
+/** End Our menu **/
+
+/** Start What the say **/
+.container{
+	gap:30px;
+}
+
+.What-the-say{
+	margin-top:50px;
+		
+}
+
+.What-the-say .subtitle {
+	color:#FFCB45;
+}
+.What-the-say .user-img img{
+	border-radius: 50%;
+}
+
+.What-the-say .user-data{
+	gap:15px;
+}
+
+.What-the-say .say{
+	background: #F1F1F1;
+    border-radius: 15px;
+    padding: 15px 20px;
+    box-shadow: 0 0 8px #1d1d1d5e;
+}
+
+.What-the-say .say p {
+	margin:0;
+}
+/** End What the say **/
+
+/** Start join our member **/
+
+.Join-our-member{
+	margin-top:100px;
+	background-image:url(../img/unsplash_2lWGQ02DGL8.png);
+	background-repeat:no-repeat;
+	padding:90px 0;
+	background-position: center;
+	background-size: contain;
+	
+}
+
+.Join-our-member h2{
+	color:white;
+}
+
+
+/** End join our member **/
+
+.footer h2 {
+	color:#1D1D1DB2;
+}
+.footer{
+	margin-top:100px;
+	background-color:#FFF9EA;
+	padding:70px 30px;
+}
+
+.info,
+.footer-logo{
+	position:relative;
+	z-index:1;
+}
+
+.footer .container{
+	position:relative;
+}
+.footer .circle{
+	width:70px;
+	height:70px;
+	border-radius:50%;
+	background-color:#FFAC4B;
+	position:absolute;
+	animation-name:moveRightLeft;
+	animation-duration:1s;
+	animation-iteration-count:infinite;
+	animation-direction:alternate-reverse; 
+}
+
+@keyframes moveRightLeft{
+	from{margin-top:0}
+	to{margin-top:20px;}
+}
+
+@keyframes custommoveRightLeft{
+	from{margin-bottom:0} 
+	to{margin-bottom: 20px;}
+}
+
+.footer .circle.circle-medium{
+	left: 500px;
+    bottom: 0;
+	animation-name:custommoveRightLeft;
+}
+
+.footer .circle.circle-larg{
+	width:99px;
+	height:99px;
+	right:0;
+}
+
+.footer .circle.circle-small{
+	width:40px;
+	height:40px;
+	left: 200px
+}
+
+.footer ul li a {
+	color:#1D1D1DB2;
+	display:block;
+	margin-bottom:10px;
+}
+
+.footer .social{
+	display:flex;
+	gap:10px;
+}
+
+.footer .social a{
+	width:45px;
+	height:48px;
+	display:flex;
+	background:#FFFFFF;
+	border-radius:50%;
+	align-items:center;
+	justify-content:center;
+	box-shadow: 0 0 8px #00000012;
+	
+}
+
+.footer .social a:hover { 
+background-color:#FFCB45;
+}
+
+.bar-menu{ display:none;}
+
+
+@media (max-width: 768px) {
+	.header-menu{
+		display:none;
+	}
+	.bar-menu{ display:block;
+	}
+	.header-btns{
+		padding: 6px 12px;
+		font-size:13px;
+	}
+	.hero .d-flex{display:block;}
+	.menus .menu{
+		flex:0 0 auto;
+		width:48%;
+		flex-wrap:wrap;
+		
+	
+	}
+	
+	
+}
